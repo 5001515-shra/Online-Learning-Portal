@@ -1,0 +1,7 @@
+echo "# Online-Learning-Portal" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/5001515-shra/Online-Learning-Portal.git
+git push -u origin main
